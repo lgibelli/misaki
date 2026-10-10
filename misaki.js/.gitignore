@@ -1,0 +1,4 @@
+node_modules/
+# copied from ../misaki/data by scripts/copy-lexicons.js
+data/us_*.json
+data/gb_*.json

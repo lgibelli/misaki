@@ -1,0 +1,197 @@
+# Hand-labeled sentences for words whose pronunciation depends on their part of speech.
+# tag<TAB>word<TAB>sentence: the word's true Penn Treebank tag in the sentence (its first occurrence).
+# The expected pronunciation is what misaki's lexicon gives for that tag.
+VBZ	lives	My neighbor lives above a bakery.
+VBZ	lives	The whole family lives on the third floor.
+VBZ	lives	Nobody lives here anymore.
+VBZ	lives	She still lives with her parents.
+VBZ	lives	He basically lives on coffee and toast.
+VBZ	lives	Grandpa lives in a small town by the lake.
+VBZ	lives	The guy who lives next door plays the drums.
+VBZ	lives	The cat lives under the porch.
+VBZ	lives	Hope lives in the strangest places.
+VBZ	lives	My sister, who lives in Denver, called today.
+NNS	lives	Their lives changed overnight.
+NNS	lives	Cats have nine lives.
+NNS	lives	The new vaccine saved thousands of lives.
+NNS	lives	We spend our lives waiting for weekends.
+NNS	lives	They were afraid for their lives.
+VBP	live	They live in a tiny apartment downtown.
+VBP	live	Most of my friends live nearby.
+VB	live	I want to live by the ocean someday.
+VB	live	Where do you live?
+JJ	live	We saw a live band last night.
+JJ	live	The game is on live television.
+JJ	live	Careful, that wire is live.
+RB	live	The concert will be broadcast live.
+VBD	read	I read the whole book yesterday.
+VBD	read	She read the letter twice before she answered.
+VBN	read	Have you read the contract?
+VBN	read	The report was read aloud at the meeting.
+VB	read	Can you read this sign from here?
+VB	read	I like to read before bed.
+VBP	read	I read the news every morning.
+VBP	read	They read a chapter to the kids every night.
+VBD	reread	He reread the email three times.
+VB	reread	You should reread the instructions.
+VBD	used	We used to go camping every summer.
+VBD	used	She used to work at the library.
+JJ	used	They bought a used car.
+VBD	used	He used a hammer to fix the shelf.
+VBN	used	This room is used for storage.
+VBD	wound	She wound the clock before bed.
+VBN	wound	The road had wound up the hill for miles.
+NN	wound	The doctor cleaned the wound.
+NN	wound	It took weeks for the wound to heal.
+VB	tear	Don't tear the wrapping paper.
+VBP	tear	They tear down old buildings every year.
+NN	tear	A single tear ran down her cheek.
+NNS	tears	She was in tears by the end of the movie.
+VBZ	tears	He always tears open his presents.
+NN	wind	The wind knocked over our fence.
+VB	wind	Don't forget to wind your watch.
+NNS	winds	Strong winds are expected tonight.
+VBZ	winds	The trail winds through the forest.
+JJ	close	We are close friends.
+RB	close	Come close so you can hear me.
+VB	close	Please close the window.
+VBP	close	The shops close at nine.
+NN	close	By the close of the day, everyone was tired.
+NN	use	What's the use of complaining?
+VB	use	Can I use your phone?
+NNS	uses	This tool has many uses.
+VBZ	uses	She uses a pencil for sketches.
+NNS	uses	Baking soda has a lot of uses.
+NN	house	Their house is at the end of the street.
+VB	house	The new building will house two hundred students.
+VBZ	houses	The museum houses a famous painting.
+NNS	houses	The houses on this street are old.
+NN	present	I bought her a present.
+JJ	present	All the students were present.
+VB	present	She will present her findings on Monday.
+VBP	present	We present our results in the next section.
+NN	record	She broke the world record.
+VB	record	Let's record the meeting.
+VBZ	records	He records every conversation.
+NNS	records	Keep your records in a safe place.
+NN	project	The project is behind schedule.
+VB	project	They project a profit next year.
+NN	object	There's a strange object on the table.
+VBP	object	I object to that comment.
+NN	subject	Math was my favorite subject.
+NN	permit	You need a permit to park here.
+VB	permit	The rules don't permit smoking indoors.
+NN	contract	He signed a two-year contract.
+VB	contract	Metal will contract when it cools.
+NN	conflict	The conflict lasted for years.
+VBP	conflict	Our schedules conflict on Tuesday.
+NN	conduct	His conduct was unacceptable.
+VB	conduct	They will conduct a survey next month.
+NN	survey	We sent out a survey to our customers.
+VB	survey	They came to survey the land.
+NN	increase	There was a sharp increase in prices.
+VB	increase	We need to increase our sales.
+NNS	increases	Rent increases are hitting families hard.
+VBZ	increases	Exercise increases your energy.
+NN	decrease	We saw a small decrease in traffic.
+VB	decrease	This should decrease the noise.
+NN	estimate	The contractor gave us an estimate.
+VB	estimate	I estimate it will take two weeks.
+JJ	separate	We sleep in separate rooms.
+VB	separate	Please separate the whites from the colors.
+JJ	moderate	He is a moderate drinker.
+VB	moderate	She will moderate the debate.
+NN	graduate	She is a graduate of a small college.
+VB	graduate	He will graduate in June.
+NN	associate	He is an associate at a law firm.
+VB	associate	I associate that song with summer.
+NN	advocate	She is a strong advocate for clean water.
+VB	advocate	We advocate for better schools.
+JJ	alternate	Take the alternate route.
+VB	alternate	The kids alternate between the two parks.
+NN	attribute	Patience is his best attribute.
+VB	attribute	They attribute the success to teamwork.
+NN	compound	The compound was surrounded by a wall.
+VB	compound	Small mistakes compound over time.
+NN	console	The game console is under the TV.
+VB	console	She tried to console her friend.
+NN	content	The content of the email was confusing.
+NN	contest	She won the contest.
+VB	contest	He will contest the decision.
+NN	convert	He is a recent convert to running.
+VB	convert	We need to convert the file to a new format.
+NN	desert	They crossed the desert on camels.
+VB	desert	Don't desert your friends when they need you.
+NN	digest	I read the weekly digest.
+VB	digest	It takes time to digest a big meal.
+NN	discount	They gave us a ten percent discount.
+NN	document	Please sign the document.
+VB	document	We need to document every step.
+NN	excuse	That's a terrible excuse.
+VB	excuse	Please excuse the mess.
+NN	import	Coffee is a major import.
+VB	import	They import cheese from France.
+NN	insert	The magazine came with a glossy insert.
+VB	insert	Insert the key and turn it.
+NN	insult	That was a real insult.
+VB	insult	I didn't mean to insult you.
+JJ	invalid	That password is invalid.
+NN	minute	Wait a minute.
+JJ	minute	There was a minute difference between the two.
+JJ	perfect	It was a perfect day.
+VB	perfect	She spent years trying to perfect the recipe.
+NN	produce	The store sells fresh produce.
+VB	produce	The factory will produce ten thousand units.
+NN	progress	We made good progress today.
+VBZ	progresses	As the disease progresses, symptoms get worse.
+NN	rebel	He was a rebel in high school.
+VB	rebel	Teenagers often rebel against their parents.
+NN	refund	I asked for a refund.
+VB	refund	They will refund your money.
+NN	refuse	The refuse was collected on Monday.
+VB	refuse	I refuse to give up.
+NN	reject	This one is a factory reject.
+VB	reject	They might reject the offer.
+NN	upset	The game ended in a huge upset.
+JJ	upset	She was upset about the news.
+NN	update	I'll send you an update tomorrow.
+VB	update	Please update your password.
+NN	upgrade	The upgrade was free.
+VB	upgrade	We plan to upgrade the kitchen.
+NN	upload	The upload failed twice.
+VB	upload	I'll upload the photos tonight.
+NN	suspect	The police arrested a suspect.
+VBP	suspect	I suspect he forgot.
+NN	transfer	The bank transfer went through.
+VB	transfer	I'll transfer the money tomorrow.
+NN	transport	Public transport here is excellent.
+VB	transport	They transport goods across the country.
+NN	abuse	The report described years of abuse.
+VB	abuse	Don't abuse the privilege.
+VB	affect	The weather can affect your mood.
+JJ	appropriate	Is this dress appropriate for a wedding?
+VB	appropriate	Congress voted to appropriate the funds.
+JJ	approximate	The approximate cost is fifty dollars.
+JJ	elaborate	They planned an elaborate dinner.
+VB	elaborate	Could you elaborate on that?
+JJ	deliberate	It was a deliberate choice.
+VB	deliberate	The jury will deliberate tomorrow.
+JJ	intimate	It was an intimate dinner for two.
+NN	delegate	She was chosen as a delegate.
+VB	delegate	A good manager knows how to delegate.
+JJ	duplicate	I found a duplicate key.
+VB	duplicate	Don't duplicate the files.
+RB	overall	Overall, the trip was a success.
+JJ	overall	The overall cost was lower than expected.
+VBP	bow	The actors bow at the end of the show.
+NN	dove	A white dove landed on the roof.
+VBD	dove	She dove into the pool.
+JJ	learned	He is a learned man.
+VBD	learned	I learned a lot this year.
+DT	that	That car is mine.
+IN	that	I know that you are busy.
+DT	a	I need a break.
+NNP	A	She got an A on the test, and plan A worked.
+PRP	I	I think so.
+RB	by	Stop by whenever you like.
+IN	by	The book was written by my aunt.

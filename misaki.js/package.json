@@ -1,0 +1,50 @@
+{
+  "name": "misaki-js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "misaki's English G2P (grapheme-to-phoneme) for Kokoro TTS, in JavaScript: part-of-speech aware, no Python",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "prepare": "node scripts/copy-lexicons.js",
+    "prepack": "node scripts/copy-lexicons.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "phonemizer": "^1.2.1"
+  },
+  "peerDependenciesMeta": {
+    "phonemizer": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "phonemizer": "^1.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lgibelli/misaki.git",
+    "directory": "misaki.js"
+  },
+  "keywords": [
+    "g2p",
+    "phonemizer",
+    "kokoro",
+    "tts",
+    "text-to-speech",
+    "misaki",
+    "heteronyms"
+  ]
+}
